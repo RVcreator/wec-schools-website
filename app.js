@@ -10,11 +10,6 @@ const stageDetails = {
       "Registered 17 March 2003 (PW.01/7/E.A.001)",
       "76 children (2026)",
       "Head: Anneth Edgar Kivenule"
-    ],
-    "highlights": [
-      "Full planned syllabus covered before annual exams",
-      "KG 3 graduation",
-      "Regular monitoring of attendance and hygiene"
     ]
   },
   "primary": {
@@ -66,7 +61,7 @@ function renderStageDetails(key) {
   return `<p>${intro}</p>
     <div class="school-details">
       <h4>Quick facts</h4><ul>${list(facts)}</ul>
-      <h4>Highlights</h4><ul>${list(highlights)}</ul>
+      ${highlights?.length ? `<h4>Highlights</h4><ul>${list(highlights)}</ul>` : ""}
     </div>`;
 }
 function selectSchool(id){$('#schoolSelect').value=id;$('#visitSchool').value=id;updateAdmissions()}
