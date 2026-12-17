@@ -17,4 +17,4 @@ renovationGift?.addEventListener('submit', () => {
   renovationGift.elements.namedItem('text').value =
     `Salaam, I would like to give USD ${amount} to WEC Schools renovations. Please share the payment details.`;
 });
-$('#sources').onclick=()=>$('#sourceDialog').showModal();$('.menu').onclick=()=>{const open=$('nav').classList.toggle('open');$('.menu').setAttribute('aria-expanded',String(open))};$$('nav a').forEach(a=>a.onclick=()=>{$('nav').classList.remove('open');$('.menu').setAttribute('aria-expanded','false')});
+$('.menu').onclick=()=>{const open=$('nav').classList.toggle('open');$('.menu').setAttribute('aria-expanded',String(open))};$$('nav a').forEach(a=>a.onclick=()=>{$('nav').classList.remove('open');$('.menu').setAttribute('aria-expanded','false')});
